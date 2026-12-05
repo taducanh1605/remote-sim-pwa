@@ -25,32 +25,33 @@
     <div class="card">
       <span class="badge">com.njk.hostsim</span>
       <h1>Chính sách Quyền riêng tư — Host SIM</h1>
-      <div class="meta">Cập nhật lần cuối: 24/11/2026 • Liên hệ: <a href="mailto:taducanhbkhn@gmail.com">taducanhbkhn@gmail.com</a></div>
+      <div class="meta">Cập nhật lần cuối: 05/12/2026 • Liên hệ: <a href="mailto:taducanhbkhn@gmail.com">taducanhbkhn@gmail.com</a></div>
       <p><strong>Host SIM</strong> là ứng dụng chạy trên thiết bị của chính bạn để chuyển tiếp cuộc gọi, tin nhắn SMS và kết nối mạng gia đình trực tiếp tới thiết bị cá nhân đã được bạn xác thực (ứng dụng <strong>Remote SIM</strong> hoặc <strong>iOS/Web PWA</strong>).</p>
       <h2>1. Dữ liệu thuộc quyền sở hữu của bạn (Không lưu trên máy chủ của nhà phát triển)</h2>
       <ul>
         <li>Nhà phát triển <strong>không vận hành máy chủ lưu trữ</strong> nội dung tin nhắn SMS, âm thanh cuộc gọi, nhật ký cuộc gọi hay danh bạ của bạn.</li>
-        <li>Mọi tin nhắn SMS, tín hiệu cuộc gọi và thông tin cấu hình chỉ truyền trực tiếp giữa máy Host và thiết bị khách do bạn kết nối, được mã hóa đầu cuối theo phiên và mật khẩu do bạn đặt.</li>
+        <li>Mọi tin nhắn SMS, tín hiệu cuộc gọi và thông tin cấu hình chỉ truyền trực tiếp giữa máy Host và thiết bị khách do bạn kết nối, được mã hóa theo phiên và mật khẩu do bạn đặt.</li>
       </ul>
       <h2>2. Quyền truy cập Android được sử dụng</h2>
       <ul>
-        <li><strong>SMS (READ_SMS, SEND_SMS, RECEIVE_SMS):</strong> Nhận và gửi tin nhắn SMS từ SIM đặt trong máy Host theo yêu cầu của bạn.</li>
-        <li><strong>Điện thoại &amp; Cuộc gọi (READ_PHONE_STATE, CALL_PHONE, ANSWER_PHONE_CALLS, READ_CALL_LOG, RECORD_AUDIO):</strong> Nhận/tạo cuộc gọi trên SIM và truyền hai chiều âm thanh giọng nói tới thiết bị của bạn trong khi gọi.</li>
-        <li><strong>Thông báo (POST_NOTIFICATIONS) &amp; Foreground Service:</strong> Hiển thị trạng thái máy trạm Host và thông báo khi có thiết bị mới yêu cầu kết nối.</li>
+        <li><strong>SMS (<code>READ_SMS</code>, <code>SEND_SMS</code>, <code>RECEIVE_SMS</code>):</strong> Chỉ dùng khi bạn bật tính năng SMS để nhận và gửi tin nhắn SMS từ SIM đặt trong máy Host tới thiết bị cá nhân đã ghép nối.</li>
+        <li><strong>Điện thoại &amp; Cuộc gọi (<code>READ_PHONE_STATE</code>, <code>READ_PHONE_NUMBERS</code>, <code>CALL_PHONE</code>, <code>ANSWER_PHONE_CALLS</code>, <code>READ_CALL_LOG</code>):</strong> Chỉ dùng khi bạn bật tính năng cuộc gọi hoặc xem danh sách SIM để nhận diện số SIM, thực hiện/trả lời cuộc gọi trên SIM và lấy số điện thoại người gọi đến (trên Android 9+ cần <code>READ_CALL_LOG</code>) nhằm hiển thị cho thiết bị khách của bạn.</li>
+        <li><strong>Thông báo &amp; Dịch vụ chạy nền (<code>POST_NOTIFICATIONS</code>, <code>FOREGROUND_SERVICE_SPECIAL_USE</code>):</strong> Giữ cầu kết nối SIM cá nhân chạy ổn định khi máy đặt tại nhà và thông báo trạng thái kết nối / ghép nối thiết bị mới.</li>
       </ul>
-      <h2>3. Quảng cáo &amp; Mua hàng trong ứng dụng</h2>
+      <h2>3. Quảng cáo, Dữ liệu Kỹ thuật &amp; Tùy chọn Gỡ quảng cáo</h2>
       <ul>
-        <li>Phiên bản miễn phí hiển thị quảng cáo thông qua <strong>Google AdMob</strong>. AdMob có thể thu thập mã quảng cáo thiết bị (Advertising ID / <code>AD_ID</code>), địa chỉ IP gần đúng và tương tác quảng cáo theo chính sách của Google.</li>
-        <li>Nếu bạn chọn mua gói <strong>Gỡ quảng cáo</strong> qua <strong>Google Play Billing</strong>, thông tin thanh toán do Google Play xử lý hoàn toàn; ứng dụng chỉ kiểm tra trạng thái đã mua để tắt vĩnh viễn quảng cáo.</li>
+        <li>Phiên bản miễn phí hiển thị quảng cáo thông qua <strong>Google AdMob</strong>. Theo khai báo An toàn dữ liệu của SDK Google Mobile Ads, AdMob có thể thu thập và chia sẻ với Google: mã quảng cáo thiết bị (<code>AD_ID</code>), vị trí gần đúng suy ra từ địa chỉ IP, lượt tương tác với ứng dụng/quảng cáo, nhật ký sự cố và dữ liệu chẩn đoán để phân phát quảng cáo, phân tích hiệu năng và phòng chống gian lận.</li>
+        <li>Người dùng tại Khu vực Kinh tế Châu Âu (EEA), Vương quốc Anh và Thụy Sĩ có thể quản lý hoặc thu hồi đồng ý quảng cáo bất kỳ lúc nào qua hộp thoại chấp thuận <strong>Google UMP GDPR</strong> trong phần Cài đặt ứng dụng.</li>
+        <li>Khi tùy chọn mua gói <strong>Gỡ quảng cáo</strong> được mở thông qua <strong>Google Play Billing</strong>, mọi thông tin thanh toán do Google Play xử lý hoàn toàn; ứng dụng chỉ xác nhận trạng thái đã mua để tắt vĩnh viễn quảng cáo.</li>
       </ul>
       <h2>4. Lưu trữ &amp; Xóa dữ liệu</h2>
-      <p>Danh sách thiết bị đã tin cậy, mật khẩu băm và cấu hình cục bộ chỉ lưu trong bộ nhớ riêng của ứng dụng trên điện thoại Host. Gỡ cài đặt hoặc xóa dữ liệu ứng dụng sẽ xóa toàn bộ dữ liệu này ngay lập tức.</p>
+      <p>Danh sách thiết bị đã tin cậy, mật khẩu băm và cấu hình cục bộ chỉ lưu trong bộ nhớ riêng của ứng dụng trên điện thoại Host. Gỡ cài đặt hoặc xóa dữ liệu ứng dụng sẽ xóa toàn bộ dữ liệu này ngay lập tức. Mọi yêu cầu hỗ trợ hoặc xóa dữ liệu xin gửi về <a href="mailto:taducanhbkhn@gmail.com">taducanhbkhn@gmail.com</a>.</p>
     </div>
 
     <div class="card">
       <span class="badge">English Version</span>
       <h1>Privacy Policy — Host SIM</h1>
-      <div class="meta">Last updated: November 24, 2026 • Contact: <a href="mailto:taducanhbkhn@gmail.com">taducanhbkhn@gmail.com</a></div>
+      <div class="meta">Last updated: December 5, 2026 • Contact: <a href="mailto:taducanhbkhn@gmail.com">taducanhbkhn@gmail.com</a></div>
       <p><strong>Host SIM</strong> (<code>com.njk.hostsim</code>) operates directly on your own Android device to bridge calls, SMS messages, and your home VPN connection exclusively to your own authenticated client devices (<strong>Remote SIM</strong> Android app or the official Web PWA at <a href="https://taducanh1605.github.io/remote-sim-pwa/">taducanh1605.github.io/remote-sim-pwa/</a>).</p>
       <h2>1. Data Ownership &amp; Direct Device-to-Device Flow</h2>
       <ul>
@@ -59,17 +60,18 @@
       </ul>
       <h2>2. Permissions Used &amp; Why</h2>
       <ul>
-        <li><strong>SMS permissions:</strong> Required solely to forward incoming SIM SMS messages to your paired device and send outgoing SMS messages that you initiate.</li>
-        <li><strong>Phone, Call Log &amp; Microphone permissions:</strong> Required to place, answer, and forward SIM voice calls to and from your paired device while a call is active.</li>
-        <li><strong>Foreground Service &amp; Notifications:</strong> Keeps the SIM bridge reachable and alerts you about pairing requests or connection state.</li>
+        <li><strong>SMS permissions (<code>READ_SMS</code>, <code>SEND_SMS</code>, <code>RECEIVE_SMS</code>):</strong> Used strictly when you enable SMS forwarding to relay incoming SIM SMS messages to your paired device and send outgoing SMS messages you initiate.</li>
+        <li><strong>Phone &amp; Call permissions (<code>READ_PHONE_STATE</code>, <code>READ_PHONE_NUMBERS</code>, <code>CALL_PHONE</code>, <code>ANSWER_PHONE_CALLS</code>, <code>READ_CALL_LOG</code>):</strong> Used to identify SIM slots, place or answer cellular calls on your SIM, and read the incoming caller number (required by Android 9+ via <code>READ_CALL_LOG</code>) so your paired device knows who is calling.</li>
+        <li><strong>Notifications &amp; Foreground Service (<code>POST_NOTIFICATIONS</code>, <code>FOREGROUND_SERVICE_SPECIAL_USE</code>):</strong> Keeps the Host SIM gateway reachable while plugged in at home and displays persistent status and pairing alerts.</li>
       </ul>
-      <h2>3. Advertising &amp; Optional In-App Purchase</h2>
+      <h2>3. Advertising, SDK Diagnostics &amp; Optional In-App Purchase</h2>
       <ul>
-        <li>The free ad-supported edition uses <strong>Google AdMob</strong>, which may process the Android Advertising ID (<code>AD_ID</code>), device info, and ad performance signals in accordance with Google's Privacy Policy.</li>
-        <li>Optional <strong>Remove Ads</strong> purchases are processed solely by <strong>Google Play Billing</strong>. We never receive your credit card or banking details.</li>
+        <li>The free ad-supported edition uses <strong>Google AdMob</strong>. In accordance with Google Mobile Ads SDK disclosures, AdMob may collect and share with Google: Android Advertising ID (<code>AD_ID</code>), approximate location inferred from IP address, app/ad interactions, crash logs, and diagnostics for advertising, analytics, and fraud prevention. All SDK data is encrypted in transit.</li>
+        <li>Users in the EEA, UK, and Switzerland can review or withdraw ad consent at any time via the in-app <strong>Google UMP GDPR Privacy Options</strong> button.</li>
+        <li>Where an optional <strong>Remove Ads</strong> one-time purchase is offered via <strong>Google Play Billing</strong>, payment processing is handled solely by Google Play; the app only verifies purchase entitlement.</li>
       </ul>
-      <h2>4. Data Retention &amp; Contact</h2>
-      <p>All configuration and paired-device records remain locally on your device and are removed when you clear app data or uninstall the app. For questions or support, email <a href="mailto:taducanhbkhn@gmail.com">taducanhbkhn@gmail.com</a>.</p>
+      <h2>4. Data Retention, Deletion &amp; Contact</h2>
+      <p>All configuration and paired-device records remain locally on your device and are permanently deleted when you clear app data or uninstall the app. For questions or data requests, email <a href="mailto:taducanhbkhn@gmail.com">taducanhbkhn@gmail.com</a>.</p>
     </div>
   </div>
 </body>

@@ -25,50 +25,54 @@
     <div class="card">
       <span class="badge">com.njk.remotesim</span>
       <h1>Chính sách Quyền riêng tư — Remote SIM</h1>
-      <div class="meta">Cập nhật lần cuối: 24/11/2026 • Liên hệ: <a href="mailto:taducanhbkhn@gmail.com">taducanhbkhn@gmail.com</a></div>
+      <div class="meta">Cập nhật lần cuối: 05/12/2026 • Liên hệ: <a href="mailto:taducanhbkhn@gmail.com">taducanhbkhn@gmail.com</a></div>
       <p><strong>Remote SIM</strong> là ứng dụng khách cá nhân kết nối trực tiếp tới máy <strong>Host SIM</strong> của chính bạn để nghe gọi, gửi/nhận tin nhắn SMS và sử dụng VPN đặt tại nhà.</p>
-      <h2>1. Nguyên tắc Không thu thập Dữ liệu Cá nhân</h2>
+      <h2>1. Nguyên tắc Không thu thập Dữ liệu Liên lạc</h2>
       <ul>
         <li>Nhà phát triển <strong>không thu thập, không tải lên máy chủ ngoài</strong> lịch sử SMS, lịch sử cuộc gọi, âm thanh đàm thoại hay danh bạ của bạn.</li>
         <li>Mọi thông tin danh bạ chỉ được đọc cục bộ (chỉ đọc) trên điện thoại nhằm hiển thị tên người gọi/người nhắn tin và không bao giờ rời khỏi thiết bị của bạn.</li>
       </ul>
-      <h2>2. Quyền Android &amp; Dịch vụ VPN (Android VpnService)</h2>
+      <h2>2. Quyền Android &amp; Dịch vụ VPN (<code>Android VpnService</code>)</h2>
       <ul>
-        <li><strong>Micro (RECORD_AUDIO):</strong> Chỉ hoạt động trong lúc bạn thực hiện hoặc trả lời cuộc gọi qua SIM để truyền giọng nói tới máy Host của bạn.</li>
-        <li><strong>Camera (CAMERA):</strong> Chỉ dùng khi bạn mở tính năng quét mã QR để điền nhanh thông tin kết nối Host.</li>
-        <li><strong>Danh bạ (READ_CONTACTS):</strong> Hiển thị tên người liên hệ thay cho số điện thoại thô ở màn hình SMS và Cuộc gọi; không sao chép hay gửi danh bạ ra ngoài.</li>
-        <li><strong>Android VpnService:</strong> Khi bạn chủ động bật công tắc VPN, ứng dụng thiết lập đường hầm VPN bảo mật đưa lưu lượng mạng trực tiếp về thiết bị <strong>Host SIM</strong> của chính bạn — không chuyển hướng qua máy chủ trung gian của bên thứ ba.</li>
+        <li><strong>Micro (<code>RECORD_AUDIO</code>):</strong> Chỉ hoạt động trong lúc bạn thực hiện hoặc trả lời cuộc gọi qua SIM để truyền giọng nói tới máy Host của bạn.</li>
+        <li><strong>Camera (<code>CAMERA</code>):</strong> Chỉ dùng khi bạn mở tính năng quét mã QR để điền nhanh thông tin kết nối Host.</li>
+        <li><strong>Danh bạ (<code>READ_CONTACTS</code>):</strong> Hiển thị tên người liên hệ thay cho số điện thoại thô ở màn hình SMS và Cuộc gọi; không sao chép hay gửi danh bạ ra ngoài.</li>
+        <li><strong>Cuộc gọi, Thông báo toàn màn hình &amp; Dịch vụ nền trước (<code>MANAGE_OWN_CALLS</code>, <code>USE_FULL_SCREEN_INTENT</code>, <code>POST_NOTIFICATIONS</code>, <code>FOREGROUND_SERVICE_SPECIAL_USE</code>):</strong> Quản lý cuộc gọi qua Android <code>ConnectionService</code>, hiển thị màn hình cuộc gọi đến khi điện thoại đang khóa và giữ kết nối tới máy Host SIM để nhận thông báo cuộc gọi/SMS tức thì.</li>
+        <li><strong>Android VpnService:</strong> Chỉ chạy sau khi bạn đồng ý thông báo nổi bật trong ứng dụng và chủ động bật công tắc VPN. Ứng dụng thiết lập đường hầm VPN mã hóa đưa lưu lượng mạng trực tiếp về thiết bị <strong>Host SIM</strong> của chính bạn — không chuyển hướng qua máy chủ VPN của bên thứ ba và không ghi nhật ký duyệt web.</li>
       </ul>
-      <h2>3. Quảng cáo &amp; Gỡ quảng cáo</h2>
+      <h2>3. Quảng cáo, Dữ liệu Kỹ thuật &amp; Tùy chọn Gỡ quảng cáo</h2>
       <ul>
-        <li>Phiên bản có quảng cáo tích hợp <strong>Google AdMob</strong> (sử dụng Advertising ID <code>AD_ID</code> theo chính sách của Google). Bạn có thể giới hạn cá nhân hóa quảng cáo trong Cài đặt Google trên điện thoại.</li>
-        <li>Tùy chọn <strong>Gỡ quảng cáo</strong> thanh toán an toàn qua <strong>Google Play Billing</strong>; ứng dụng không lưu thông tin thẻ hay tài khoản ngân hàng.</li>
+        <li>Phiên bản có quảng cáo tích hợp <strong>Google AdMob</strong>. Theo khai báo An toàn dữ liệu của SDK Google Mobile Ads, AdMob có thể thu thập và chia sẻ với Google: mã quảng cáo thiết bị (<code>AD_ID</code>), vị trí gần đúng suy ra từ địa chỉ IP, lượt tương tác với ứng dụng/quảng cáo, nhật ký sự cố và dữ liệu chẩn đoán để hiển thị quảng cáo, phân tích và chống gian lận.</li>
+        <li>Người dùng tại EEA, Vương quốc Anh và Thụy Sĩ có thể xem lại hoặc thay đổi đồng ý quảng cáo bất kỳ lúc nào qua nút <strong>Tùy chọn quyền riêng tư quảng cáo (Google UMP GDPR)</strong> ngay trong phần Cài đặt ứng dụng.</li>
+        <li>Khi tùy chọn mua gói <strong>Gỡ quảng cáo</strong> được mở qua <strong>Google Play Billing</strong>, thanh toán được Google Play xử lý hoàn toàn; ứng dụng không lưu thông tin thẻ hay tài khoản ngân hàng.</li>
       </ul>
-      <h2>4. Xóa dữ liệu</h2>
-      <p>Bạn có thể xóa toàn bộ lịch sử SMS/cuộc gọi cục bộ và thông tin kết nối bất kỳ lúc nào bằng cách xóa dữ liệu ứng dụng trong Cài đặt Android hoặc gỡ cài đặt ứng dụng.</p>
+      <h2>4. Xóa dữ liệu &amp; Liên hệ</h2>
+      <p>Bạn có thể xóa toàn bộ lịch sử SMS/cuộc gọi cục bộ và thông tin kết nối bất kỳ lúc nào bằng cách xóa dữ liệu ứng dụng trong Cài đặt Android hoặc gỡ cài đặt ứng dụng. Mọi thắc mắc hoặc yêu cầu xóa dữ liệu xin liên hệ <a href="mailto:taducanhbkhn@gmail.com">taducanhbkhn@gmail.com</a>.</p>
     </div>
 
     <div class="card">
       <span class="badge">English Version</span>
       <h1>Privacy Policy — Remote SIM</h1>
-      <div class="meta">Last updated: November 24, 2026 • Contact: <a href="mailto:taducanhbkhn@gmail.com">taducanhbkhn@gmail.com</a></div>
+      <div class="meta">Last updated: December 5, 2026 • Contact: <a href="mailto:taducanhbkhn@gmail.com">taducanhbkhn@gmail.com</a></div>
       <p><strong>Remote SIM</strong> (<code>com.njk.remotesim</code>) and its companion web app (<a href="https://taducanh1605.github.io/remote-sim-pwa/">taducanh1605.github.io/remote-sim-pwa/</a>) connect directly to your own <strong>Host SIM</strong> device.</p>
       <h2>1. Zero Developer Collection of Communications</h2>
       <ul>
         <li>We do <strong>not</strong> operate any server that collects, reads, stores, or sells your SMS messages, call recordings, contacts, or browsing activity.</li>
         <li>Contacts are accessed read-only strictly inside the app to match caller IDs and SMS recipients; your address book is never uploaded anywhere.</li>
       </ul>
-      <h2>2. Permissions &amp; Android VpnService Usage</h2>
+      <h2>2. Permissions &amp; <code>Android VpnService</code> Usage</h2>
       <ul>
-        <li><strong>Microphone:</strong> Used exclusively during active SIM voice calls.</li>
-        <li><strong>Camera:</strong> Used solely when scanning the pairing QR code shown on your Host SIM device.</li>
-        <li><strong>Read Contacts:</strong> Used locally to display contact names alongside phone numbers.</li>
-        <li><strong>Android VpnService:</strong> Used only when you explicitly turn on the VPN switch to route your internet traffic securely through your own Host SIM device at home. No third-party VPN servers are involved.</li>
+        <li><strong>Microphone (<code>RECORD_AUDIO</code>):</strong> Used exclusively during active SIM voice calls to stream your uplink voice audio.</li>
+        <li><strong>Camera (<code>CAMERA</code>):</strong> Used solely when scanning the pairing QR code shown on your Host SIM device.</li>
+        <li><strong>Read Contacts (<code>READ_CONTACTS</code>):</strong> Used locally to display contact names alongside phone numbers.</li>
+        <li><strong>Calls, Full-Screen Incoming Alert &amp; Foreground Service (<code>MANAGE_OWN_CALLS</code>, <code>USE_FULL_SCREEN_INTENT</code>, <code>POST_NOTIFICATIONS</code>, <code>FOREGROUND_SERVICE_SPECIAL_USE</code>):</strong> Integrates with Android Telecom <code>ConnectionService</code>, displays full-screen incoming call UI on locked devices, and maintains persistent connectivity to your paired Host SIM.</li>
+        <li><strong>Android VpnService:</strong> Activated only after prominent in-app disclosure and explicit user action to route internet traffic through an encrypted tunnel directly to your own paired Host SIM device at home. No third-party VPN servers or browsing logs are used.</li>
       </ul>
-      <h2>3. Google AdMob &amp; In-App Billing</h2>
+      <h2>3. Advertising, SDK Diagnostics &amp; Optional In-App Billing</h2>
       <ul>
-        <li>The ad-supported release displays ads via <strong>Google AdMob</strong> (using <code>AD_ID</code> under Google's policies).</li>
-        <li>The optional one-time <strong>Remove Ads</strong> upgrade is handled strictly by <strong>Google Play Billing</strong>.</li>
+        <li>The ad-supported edition uses <strong>Google AdMob</strong>. Per Google Mobile Ads SDK disclosures, AdMob may collect and share with Google: Android Advertising ID (<code>AD_ID</code>), approximate location inferred from IP address, app/ad interactions, crash logs, and diagnostics for ads, analytics, and fraud prevention. All SDK traffic is encrypted in transit.</li>
+        <li>Users in the EEA, UK, and Switzerland can manage or withdraw ad consent anytime via the in-app <strong>Google UMP GDPR Privacy Options</strong> control.</li>
+        <li>Where the optional one-time <strong>Remove Ads</strong> upgrade is offered, it is handled strictly by <strong>Google Play Billing</strong>.</li>
       </ul>
       <h2>4. Data Deletion &amp; Contact</h2>
       <p>All SMS/call history and connection profiles reside locally on your device and are permanently deleted upon uninstalling the app or clearing app storage. Support email: <a href="mailto:taducanhbkhn@gmail.com">taducanhbkhn@gmail.com</a>.</p>
