@@ -25,20 +25,19 @@
     <div class="card">
       <span class="badge">com.njk.remotesim</span>
       <h1>Chính sách Quyền riêng tư — Remote SIM</h1>
-      <div class="meta">Cập nhật lần cuối: 05/12/2026 • Liên hệ: <a href="mailto:taducanhbkhn@gmail.com">taducanhbkhn@gmail.com</a></div>
-      <p><strong>Remote SIM</strong> là ứng dụng khách cá nhân kết nối trực tiếp tới máy <strong>Host SIM</strong> của chính bạn để nghe gọi, gửi/nhận tin nhắn SMS và sử dụng VPN đặt tại nhà.</p>
+      <div class="meta">Cập nhật lần cuối: 07/12/2026 • Liên hệ: <a href="mailto:taducanhbkhn@gmail.com">taducanhbkhn@gmail.com</a></div>
+      <p><strong>Remote SIM</strong> là ứng dụng khách cá nhân kết nối trực tiếp tới máy <strong>Host SIM</strong> của chính bạn để nghe gọi hai chiều và gửi/nhận tin nhắn SMS từ xa.</p>
       <h2>1. Nguyên tắc Không thu thập Dữ liệu Liên lạc</h2>
       <ul>
         <li>Nhà phát triển <strong>không thu thập, không tải lên máy chủ ngoài</strong> lịch sử SMS, lịch sử cuộc gọi, âm thanh đàm thoại hay danh bạ của bạn.</li>
         <li>Mọi thông tin danh bạ chỉ được đọc cục bộ (chỉ đọc) trên điện thoại nhằm hiển thị tên người gọi/người nhắn tin và không bao giờ rời khỏi thiết bị của bạn.</li>
       </ul>
-      <h2>2. Quyền Android &amp; Dịch vụ VPN (<code>Android VpnService</code>)</h2>
+      <h2>2. Quyền truy cập Android được sử dụng</h2>
       <ul>
         <li><strong>Micro (<code>RECORD_AUDIO</code>):</strong> Chỉ hoạt động trong lúc bạn thực hiện hoặc trả lời cuộc gọi qua SIM để truyền giọng nói tới máy Host của bạn.</li>
         <li><strong>Camera (<code>CAMERA</code>):</strong> Chỉ dùng khi bạn mở tính năng quét mã QR để điền nhanh thông tin kết nối Host.</li>
         <li><strong>Danh bạ (<code>READ_CONTACTS</code>):</strong> Hiển thị tên người liên hệ thay cho số điện thoại thô ở màn hình SMS và Cuộc gọi; không sao chép hay gửi danh bạ ra ngoài.</li>
         <li><strong>Cuộc gọi, Thông báo toàn màn hình &amp; Dịch vụ nền trước (<code>MANAGE_OWN_CALLS</code>, <code>USE_FULL_SCREEN_INTENT</code>, <code>POST_NOTIFICATIONS</code>, <code>FOREGROUND_SERVICE_SPECIAL_USE</code>):</strong> Quản lý cuộc gọi qua Android <code>ConnectionService</code>, hiển thị màn hình cuộc gọi đến khi điện thoại đang khóa và giữ kết nối tới máy Host SIM để nhận thông báo cuộc gọi/SMS tức thì.</li>
-        <li><strong>Android VpnService:</strong> Chỉ chạy sau khi bạn đồng ý thông báo nổi bật trong ứng dụng và chủ động bật công tắc VPN. Ứng dụng thiết lập đường hầm VPN mã hóa đưa lưu lượng mạng trực tiếp về thiết bị <strong>Host SIM</strong> của chính bạn — không chuyển hướng qua máy chủ VPN của bên thứ ba và không ghi nhật ký duyệt web.</li>
       </ul>
       <h2>3. Quảng cáo, Dữ liệu Kỹ thuật &amp; Tùy chọn Gỡ quảng cáo</h2>
       <ul>
@@ -53,20 +52,19 @@
     <div class="card">
       <span class="badge">English Version</span>
       <h1>Privacy Policy — Remote SIM</h1>
-      <div class="meta">Last updated: December 5, 2026 • Contact: <a href="mailto:taducanhbkhn@gmail.com">taducanhbkhn@gmail.com</a></div>
-      <p><strong>Remote SIM</strong> (<code>com.njk.remotesim</code>) and its companion web app (<a href="https://taducanh1605.github.io/remote-sim-pwa/">taducanh1605.github.io/remote-sim-pwa/</a>) connect directly to your own <strong>Host SIM</strong> device.</p>
+      <div class="meta">Last updated: December 7, 2026 • Contact: <a href="mailto:taducanhbkhn@gmail.com">taducanhbkhn@gmail.com</a></div>
+      <p><strong>Remote SIM</strong> (<code>com.njk.remotesim</code>) and its companion web app (<a href="https://taducanh1605.github.io/remote-sim-pwa/">taducanh1605.github.io/remote-sim-pwa/</a>) connect directly to your own <strong>Host SIM</strong> device for two-way calling and SMS messaging.</p>
       <h2>1. Zero Developer Collection of Communications</h2>
       <ul>
         <li>We do <strong>not</strong> operate any server that collects, reads, stores, or sells your SMS messages, call recordings, contacts, or browsing activity.</li>
         <li>Contacts are accessed read-only strictly inside the app to match caller IDs and SMS recipients; your address book is never uploaded anywhere.</li>
       </ul>
-      <h2>2. Permissions &amp; <code>Android VpnService</code> Usage</h2>
+      <h2>2. Permissions Used &amp; Why</h2>
       <ul>
         <li><strong>Microphone (<code>RECORD_AUDIO</code>):</strong> Used exclusively during active SIM voice calls to stream your uplink voice audio.</li>
         <li><strong>Camera (<code>CAMERA</code>):</strong> Used solely when scanning the pairing QR code shown on your Host SIM device.</li>
         <li><strong>Read Contacts (<code>READ_CONTACTS</code>):</strong> Used locally to display contact names alongside phone numbers.</li>
         <li><strong>Calls, Full-Screen Incoming Alert &amp; Foreground Service (<code>MANAGE_OWN_CALLS</code>, <code>USE_FULL_SCREEN_INTENT</code>, <code>POST_NOTIFICATIONS</code>, <code>FOREGROUND_SERVICE_SPECIAL_USE</code>):</strong> Integrates with Android Telecom <code>ConnectionService</code>, displays full-screen incoming call UI on locked devices, and maintains persistent connectivity to your paired Host SIM.</li>
-        <li><strong>Android VpnService:</strong> Activated only after prominent in-app disclosure and explicit user action to route internet traffic through an encrypted tunnel directly to your own paired Host SIM device at home. No third-party VPN servers or browsing logs are used.</li>
       </ul>
       <h2>3. Advertising, SDK Diagnostics &amp; Optional In-App Billing</h2>
       <ul>
