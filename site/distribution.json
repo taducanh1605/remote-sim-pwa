@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "product": "remote-sim-pwa",
+  "version": "5861cfd5d2",
+  "files": {
+    ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "app.5861cfd5d2.js": "5861cfd5d25f384496b9fc306d4afdc5e39e630ed11b60275ead17e7567b9f1f",
+    "aw.48f79365e7.js": "48f79365e724effbedc0bec45ec22aafd25c6c49ee93e8101614fe389723a85a",
+    "icons/icon-180.png": "6ec2bd6a51c0dcb453a5bb6cff659d5ba8e4c4e2edfb93f1e8319c7339d7af1c",
+    "icons/icon-192.png": "50a2bf3902ea8e8da05aa7a9457ef8d1b2d2b3a809b428282614be37dc45e9f4",
+    "icons/icon-512.png": "4206bd8ec3e4c418b607aa6d9125b341a272861b16bd6987039203999cf7c3f1",
+    "index.html": "1be5c949d981c7c02acb383b163cdc4c32b936c0bde20fb2b9fcfdbc8a8430d5",
+    "manifest.webmanifest": "a8513c1cfca85dfea2acca39ebbb87d6f3748deaa7d4b04c364259c2a8247d3c",
+    "privacy-host.html": "baba184118ccfa32d683396f9151f1dc7a2c235def56af2603208efaada867b8",
+    "privacy-remote.html": "2b69293b1ff1dff397bd53d0ec9d4770be2dfd5b9e4a8531ccb54d03004e2c50",
+    "qr.6c95a7260a.js": "6c95a7260acc6f3abf3fa5f59a63b30fb65b5dfeb7931cf2cc42091e5b2e3aa7",
+    "service-worker.js": "f0ae401d78955ebd43b08a325f0e84f68f89c036e3cf0d45f676a1e8bd78e780",
+    "styles.b02835f4.css": "b02835f440fff28ecf8cf984bef4a5d36becde1e14ae471934ea5611192c9f6e"
+  }
+}

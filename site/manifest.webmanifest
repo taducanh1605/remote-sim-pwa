@@ -2,6 +2,8 @@
   "name": "Remote SIM",
   "short_name": "Remote SIM",
   "description": "Nhắn tin SMS, nghe gọi hai chiều và đường hầm IP tại nhà qua thiết bị Remote SIM.",
+  "lang": "vi",
+  "dir": "ltr",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
