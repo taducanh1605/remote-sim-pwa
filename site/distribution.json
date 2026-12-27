@@ -1,21 +1,21 @@
 {
   "schema": 1,
   "product": "remote-sim-pwa",
-  "version": "e55ebe815f",
+  "version": "df597404ef",
   "files": {
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "app-ads.txt": "1421805eff2fb5a7c3c43cc56a42daa2ae9a56d61a3a6cea8bcba5866d4460e0",
-    "app.e55ebe815f.js": "e55ebe815f224868662363e742023b7674b15f5a1bdd66f829265a5b8fb921e1",
+    "app.df597404ef.js": "df597404efce0e68243ba6d3b18651fbb01e61b82d2e55e3aec6044ce3084cea",
     "aw.48f79365e7.js": "48f79365e724effbedc0bec45ec22aafd25c6c49ee93e8101614fe389723a85a",
     "icons/icon-180.png": "6ec2bd6a51c0dcb453a5bb6cff659d5ba8e4c4e2edfb93f1e8319c7339d7af1c",
     "icons/icon-192.png": "50a2bf3902ea8e8da05aa7a9457ef8d1b2d2b3a809b428282614be37dc45e9f4",
     "icons/icon-512.png": "4206bd8ec3e4c418b607aa6d9125b341a272861b16bd6987039203999cf7c3f1",
-    "index.html": "96c0bc82935929e3747f1aab555ca659ff2470828d76d2fe957539b034e9ba82",
+    "index.html": "ab178f71b461ddc4bf93d78d5f256d6ef671c4b465188f199610f179e305b7c8",
     "manifest.webmanifest": "a8513c1cfca85dfea2acca39ebbb87d6f3748deaa7d4b04c364259c2a8247d3c",
     "privacy-host.html": "baba184118ccfa32d683396f9151f1dc7a2c235def56af2603208efaada867b8",
     "privacy-remote.html": "65c4a2633cc869fc776676999a8b2dc06740f20abc377fc1caa86acf2da06d07",
-    "qr.496b76fc85.js": "496b76fc85919001e44a5d56c45067c92383e01fcc1d7eb62c4b673edacea90a",
-    "service-worker.js": "d994decdacb7dce4ed1e512fc23b299575f394c1ae50d79fbaeb25c4ca182e58",
-    "styles.f93d43c0.css": "f93d43c0ffbc86f212eac550c4db31beaa1082da2f4a3a16219705de5d49b129"
+    "qr.829a63a2a4.js": "829a63a2a4657683e8552e89cab8a6a8284d1f73c2a9bdd2d827ed09bf15f78a",
+    "service-worker.js": "92692a757d6485de16636eca3c9474b60421cceda06258498d688027770e44ca",
+    "styles.06c7e2ef.css": "06c7e2ef6b277c611c006a4532851a83f2c1dca8e74c0079000c9b72e9f49e78"
   }
 }
